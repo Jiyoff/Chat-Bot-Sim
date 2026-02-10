@@ -1,0 +1,1 @@
+Developer Bio: This project is supervised and maintained by Ardy Jalina. I am a Computer Science student exploring Different Intelligent Systems and Python GUI development.
